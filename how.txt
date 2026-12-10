@@ -1,2 +1,2 @@
-PS C:\Users\🖤 Katie 🖤\Documents\DiscordGifEasy> python -m venv venv              
-PS C:\Users\🖤 Katie 🖤\Documents\DiscordGifEasy> venv\Scripts\activate   
+ python -m venv venv              
+venv\Scripts\activate   
